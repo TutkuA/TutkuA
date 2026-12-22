@@ -1,12 +1,28 @@
-# 💫 About Me:
-Hello there! 🖐<br><br>I'm Tutku, a software engineer based in Turkey. I thrive on blending technical expertise with design to craft beautiful and efficient applications. My mission is to develop scalable and effective software solutions that deliver engaging and seamless user experiences.<br><br>I am passionate about continuously expanding my knowledge in the tech world and enjoy working on various side projects, many of which are housed in private repositories.<br><br>Feel free to explore my work and connect!
+# Tutku Altaş
 
+**Software Engineer · Java Backend & Game Development**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/fanescave) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tutku-altas/) 
+I build REST APIs with Java and Spring Boot, and I make games with Godot and GDScript. I’m based in Çorum, Türkiye, and open to junior software engineering roles, including remote work.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
+[LinkedIn](https://www.linkedin.com/in/tutku-altas/) · [Games on itch.io](https://fane-dev.itch.io/) · [Area31 Studios](https://area31-studios.itch.io/)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=TutkuA&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Java backend
+
+During a year of hands-on training at Archi’s Academy, I built and tested REST APIs, worked with PostgreSQL, and reviewed code with teammates.
+
+**Parking management** · Java, Maven, JUnit 5  
+Our team needed a way to retrieve the most recent vehicle departure first. I implemented the departure history using a stack and wrote unit tests for the `Vehicle` class.
+
+## Game development
+
+I contributed to Area31 Studios games as **Fane_Dev**. Here are two game jam projects I helped program.
+
+| Game | How it plays | My role |
+| --- | --- | --- |
+| [Possessor’s Plight](https://area31-studios.itch.io/possessors-plight) | Dash as a ghost, then possess an enemy to attack. | Developer · Boss Rush Jam 2025 |
+| [Guilty Fragments](https://area31-studios.itch.io/guilty-fragments) | Investigate your own murder and identify the killer and weapon to escape Limbo. | Programmer · Winter MelonJam 2024 |
+
+## Other work
+
+- **Malicious JavaScript detection** · For my bachelor’s thesis, I built a Node.js tool that checks code for six categories of threats without executing it and displays a weighted risk score.
+- **[Energy data analysis](https://github.com/TutkuA/PythonDataProcessing/blob/main/TutkuAltas4.ipynb)** · I used Python and pandas to explore Excel datasets and chart energy indicators in a Jupyter notebook.
